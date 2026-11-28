@@ -1,0 +1,437 @@
+<!doctype html>
+<html lang="es">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta http-equiv="Cache-Control" content="no-cache, no-store, must-revalidate" />
+    <meta http-equiv="Pragma" content="no-cache" />
+    <meta http-equiv="Expires" content="0" />
+    <meta name="theme-color" content="#f6dcdc" />
+    <meta
+      name="description"
+      content="Hay momentos que merecen quedar en una foto para siempre, y este es uno de ellos 📸 Te invito a celebrar mis XV conmigo el miércoles 30 de diciembre. ¡Me encantaría que estés! 💗✨"
+    />
+    <link rel="canonical" href="https://bloomdate-jeanna15.netlify.app/" />
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://bloomdate-jeanna15.netlify.app/" />
+    <meta property="og:locale" content="es_AR" />
+    <meta property="og:site_name" content="Mis XV · Jeanna" />
+    <meta property="og:title" content="Mis XV · Jeanna" />
+    <meta
+      property="og:description"
+      content="Hay momentos que merecen quedar en una foto para siempre, y este es uno de ellos 📸 Te invito a celebrar mis XV conmigo el miércoles 30 de diciembre. ¡Me encantaría que estés! 💗✨"
+    />
+    <meta property="og:image" content="https://bloomdate-jeanna15.netlify.app/assets/whatsapp-jeanna.jpg?v=1" />
+    <meta property="og:image:secure_url" content="https://bloomdate-jeanna15.netlify.app/assets/whatsapp-jeanna.jpg?v=1" />
+    <meta property="og:image:type" content="image/jpeg" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Jeanna, mis XV, en letras rose gold, con vestido turquesa sobre fondo rosa. 30 de diciembre de 2026" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="Mis XV · Jeanna" />
+    <meta name="twitter:description" content="Hay momentos que merecen quedar en una foto para siempre, y este es uno de ellos 📸 Te invito a celebrar mis XV conmigo el miércoles 30 de diciembre. ¡Me encantaría que estés! 💗✨" />
+    <meta name="twitter:image" content="https://bloomdate-jeanna15.netlify.app/assets/whatsapp-jeanna.jpg?v=1" />
+    <title>Mis XV · Jeanna</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      rel="stylesheet"
+      href="https://fonts.googleapis.com/css2?family=Great+Vibes&family=Montserrat:wght@500;600&family=Oswald:wght@500;600&family=Playfair+Display:wght@600&display=swap"
+    />
+    <link rel="preload" as="image" href="assets/portada.jpg" fetchpriority="high" />
+    <link rel="stylesheet" href="styles.css?v=20261127-6" />
+  </head>
+  <body class="intro-is-open">
+    <!-- Intro: visor de cámara. Un solo botón: la música entra siempre. Al tocarlo,
+         el obturador se cierra, dispara el flash y se abre hacia la portada. -->
+    <div class="invitation-intro" role="dialog" aria-modal="true" aria-label="Bienvenida a los XV de Jeanna">
+      <div class="intro-shutter intro-shutter--top" aria-hidden="true"></div>
+      <div class="intro-shutter intro-shutter--bottom" aria-hidden="true"></div>
+      <div class="intro-viewfinder" aria-hidden="true">
+        <i></i><i></i><i></i><i></i>
+        <span class="intro-viewfinder__rec">REC</span>
+        <span class="intro-viewfinder__data">ISO 15 · f/1.5 · 1/15</span>
+      </div>
+      <div class="invitation-intro__content">
+        <svg class="invitation-intro__camera" viewBox="0 0 120 84" aria-hidden="true">
+          <path d="M10 24h22l8-12h40l8 12h22a6 6 0 0 1 6 6v42a6 6 0 0 1-6 6H10a6 6 0 0 1-6-6V30a6 6 0 0 1 6-6z" />
+          <circle cx="60" cy="50" r="20" />
+          <circle cx="60" cy="50" r="11" />
+          <path d="M94 34h10" />
+        </svg>
+        <p class="invitation-intro__kicker">MIS XV</p>
+        <p class="invitation-intro__name">Jeanna</p>
+        <span class="invitation-intro__line" aria-hidden="true"></span>
+        <p class="invitation-intro__question">Hay un momento para capturar</p>
+        <div class="invitation-intro__actions">
+          <button id="introEnter" class="intro-action" type="button">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" /><circle cx="12" cy="13.5" r="3.6" /></svg>
+            ABRIR INVITACIÓN
+          </button>
+        </div>
+      </div>
+      <div class="intro-flash" aria-hidden="true"></div>
+    </div>
+
+    <main id="invitationMain" class="invitation" tabindex="-1" aria-label="Invitación a los XV años de Jeanna">
+      <section class="panel panel--cover" aria-labelledby="cover-title" style="--edge-top: #f3d6d6; --edge-bottom: #f1d0d0">
+        <div class="panel__stage">
+          <h1 id="cover-title" class="sr-only">Mis XV, Jeanna</h1>
+          <img src="assets/portada.jpg" alt="Jeanna, mis XV. Jeanna de espaldas con vestido turquesa, mirando a cámara, sobre fondo rosa" width="940" height="1672" fetchpriority="high" />
+          <!-- Autofoco: al entrar la portada arranca desenfocada, el cuadro de foco se
+               cierra sobre la cara, se enfoca y dispara el flash. -->
+          <span class="cover-focus" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+          <span class="cover-flash" aria-hidden="true"></span>
+        </div>
+      </section>
+
+      <section class="panel panel--guests" aria-labelledby="guests-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="guests-title" class="sr-only">Esta invitación fue creada especialmente para</h2>
+          <img
+            id="imagen-invitados"
+            class="piece"
+            src="assets/invitados.jpg?v=2"
+            alt="Invitados. Esta invitación es para ustedes. Hemos reservado lugares para ustedes"
+            width="941"
+            height="1672"
+            loading="lazy"
+          />
+          <p id="nombres-invitados" class="guest-name"></p>
+          <p id="cantidad-lugares" class="guest-places"></p>
+        </div>
+      </section>
+
+      <section class="panel panel--countdown" aria-labelledby="countdown-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="countdown-title" class="sr-only">Faltan para mis XV</h2>
+          <img class="piece" src="assets/cuenta-regresiva.jpg" alt="Cuenta regresiva: días, horas, minutos y segundos" width="941" height="1672" loading="lazy" />
+          <!-- Los diafragmas giran; el de segundos "dispara" un paso por segundo. -->
+          <div class="fx-wrap" aria-hidden="true">
+            <img class="fx fx-iris fx-iris--1" src="assets/fx/diafragma-1.png" alt="" loading="lazy" />
+            <img class="fx fx-iris fx-iris--2" src="assets/fx/diafragma-2.png" alt="" loading="lazy" />
+            <img class="fx fx-iris fx-iris--3" src="assets/fx/diafragma-3.png" alt="" loading="lazy" />
+            <img class="fx fx-iris fx-iris--4" id="irisSeconds" src="assets/fx/diafragma-4.png" alt="" loading="lazy" />
+          </div>
+          <div class="countdown" role="timer" aria-live="off" aria-label="Tiempo restante para la fiesta">
+            <div class="countdown__unit"><span id="days" class="countdown__value">00</span><span class="countdown__label">DÍAS</span></div>
+            <div class="countdown__unit"><span id="hours" class="countdown__value">00</span><span class="countdown__label">HORAS</span></div>
+            <div class="countdown__unit"><span id="minutes" class="countdown__value">00</span><span class="countdown__label">MINUTOS</span></div>
+            <div class="countdown__unit"><span id="seconds" class="countdown__value">00</span><span class="countdown__label">SEGUNDOS</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--date" aria-labelledby="date-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="date-title" class="sr-only">Fecha y hora</h2>
+          <img class="piece" src="assets/fecha-hora.jpg" alt="Día y hora. 30 de diciembre de 2026, 8:00 p. m." width="941" height="1672" loading="lazy" />
+          <!-- Pantalla de la cámara: reflejo que la cruza y disparo con flash al llegar. -->
+          <div class="fx-wrap" aria-hidden="true">
+            <span class="fx fx-glare fx-glare--camera"></span>
+            <span class="fx fx-shot"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--map" aria-labelledby="map-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="map-title" class="sr-only">Cómo llegar</h2>
+          <img class="piece" src="assets/como-llegar.jpg" alt="Cómo llegar. La Cueva de los Amigos" width="941" height="1672" loading="lazy" />
+          <!-- Un punto de luz recorre la ruta hasta el pin, que late con ondas al llegar.
+               Coordenadas de la pieza (940 × 1672). -->
+          <svg id="mapRide" class="fx map-ride" viewBox="0 0 940 1672" preserveAspectRatio="none" aria-hidden="true" focusable="false">
+            <defs>
+              <path id="mapRoute" d="M270 1048 L338 945 Q350 930 368 930 L435 930 Q458 930 466 905 L480 858 Q488 832 512 832 L590 831 Q615 829 624 803 L630 786" />
+              <filter id="mapGlow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="5" /></filter>
+            </defs>
+            <use class="map-ride__trail" href="#mapRoute" pathLength="1">
+              <animate attributeName="stroke-dashoffset" values="1;0;0;0" keyTimes="0;0.55;0.85;1" dur="6s" repeatCount="indefinite" />
+              <animate attributeName="opacity" values="0;1;1;0" keyTimes="0;0.05;0.8;0.95" dur="6s" repeatCount="indefinite" />
+            </use>
+            <g class="map-ride__ripples">
+              <ellipse cx="630" cy="786" rx="20" ry="8">
+                <animate attributeName="rx" values="20;20;70;70" keyTimes="0;0.55;0.85;1" dur="6s" repeatCount="indefinite" />
+                <animate attributeName="ry" values="8;8;26;26" keyTimes="0;0.55;0.85;1" dur="6s" repeatCount="indefinite" />
+                <animate attributeName="opacity" values="0;0.9;0;0" keyTimes="0;0.55;0.85;1" dur="6s" repeatCount="indefinite" />
+              </ellipse>
+              <ellipse cx="630" cy="786" rx="20" ry="8">
+                <animate attributeName="rx" values="20;20;70;70" keyTimes="0;0.65;0.95;1" dur="6s" repeatCount="indefinite" />
+                <animate attributeName="ry" values="8;8;26;26" keyTimes="0;0.65;0.95;1" dur="6s" repeatCount="indefinite" />
+                <animate attributeName="opacity" values="0;0.7;0;0" keyTimes="0;0.65;0.95;1" dur="6s" repeatCount="indefinite" />
+              </ellipse>
+            </g>
+            <g class="map-ride__dot" opacity="0">
+              <animateMotion dur="6s" repeatCount="indefinite" calcMode="spline" keyPoints="0;1;1" keyTimes="0;0.55;1" keySplines="0.4 0 0.3 1;0 0 1 1">
+                <mpath href="#mapRoute" />
+              </animateMotion>
+              <animate attributeName="opacity" values="0;1;1;0;0" keyTimes="0;0.04;0.55;0.62;1" dur="6s" repeatCount="indefinite" />
+              <circle r="22" fill="#fff" opacity="0.7" filter="url(#mapGlow)" />
+              <circle r="9" fill="#fff" stroke="#c2606a" stroke-width="3" />
+            </g>
+          </svg>
+          <a
+            class="hotspot hotspot--map"
+            href="https://maps.app.goo.gl/xWkTWzoB8GGzjirx9?g_st=aw"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="sr-only">Ver ubicación en Google Maps</span>
+          </a>
+        </div>
+      </section>
+
+      <section class="panel panel--dress-code" aria-labelledby="dress-code-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="dress-code-title" class="sr-only">Código de vestimenta</h2>
+          <img class="piece" src="assets/dress-code.jpg" alt="Dress code formal. Se reserva el color azul celeste para la quinceañera" width="941" height="1672" loading="lazy" />
+          <!-- Brillos sobre el vestido y un reflejo que cruza la muestra celeste. -->
+          <div class="fx-wrap fx-twinkles" aria-hidden="true">
+            <i style="--x: 20%; --y: 38%; --d: 0s"></i><i style="--x: 36%; --y: 47%; --d: 1.1s"></i>
+            <i style="--x: 15%; --y: 60%; --d: 2.2s"></i><i style="--x: 44%; --y: 66%; --d: 0.6s"></i>
+            <i style="--x: 28%; --y: 72%; --d: 1.7s"></i><i style="--x: 52%; --y: 28%; --d: 2.8s"></i>
+            <i style="--x: 70%; --y: 33%; --d: 0.3s"></i><i style="--x: 78%; --y: 55%; --d: 1.4s"></i>
+            <span class="fx fx-glare fx-glare--swatch"></span>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--bloomkeep" aria-labelledby="bloomkeep-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="bloomkeep-title" class="sr-only">BloomKeep</h2>
+          <img
+            class="piece"
+            src="assets/bloomkeep.jpg"
+            alt="BloomKeep. Comparte tus fotos y videos de esta noche"
+            width="941"
+            height="1672"
+            loading="lazy"
+          />
+          <!-- La foto del celular brilla y el botón de subir late. -->
+          <div class="fx-wrap" aria-hidden="true">
+            <span class="fx fx-glare fx-glare--photo"></span>
+            <span class="fx fx-pulse fx-pulse--upload"></span>
+          </div>
+          <a class="hotspot hotspot--bloomkeep" href="https://app.bloomkeep.site/jeanna-15" target="_blank" rel="noreferrer">
+            <span class="sr-only">Ir a BloomKeep</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Galería en polaroids. Las fotos que todavía no estén en assets/ se quitan solas
+           (y si no hay ninguna, la sección no se muestra). -->
+      <section class="panel panel--gallery" aria-labelledby="gallery-title">
+        <div class="gallery__head">
+          <p class="gallery__kicker">GALERÍA</p>
+          <h2 id="gallery-title" class="gallery__title">Un poquito de mí</h2>
+          <span class="gallery__swoosh" aria-hidden="true"></span>
+        </div>
+        <div class="gallery__track" id="galleryTrack" tabindex="0" aria-label="Fotos de Jeanna, deslizá para ver más">
+          <figure class="gallery__slide"><button type="button" class="gallery__open"><img src="assets/galeria-01.webp" alt="Foto de Jeanna" loading="lazy" /></button></figure>
+          <figure class="gallery__slide"><button type="button" class="gallery__open"><img src="assets/galeria-02.webp" alt="Foto de Jeanna" loading="lazy" /></button></figure>
+          <figure class="gallery__slide"><button type="button" class="gallery__open"><img src="assets/galeria-03.webp" alt="Foto de Jeanna" loading="lazy" /></button></figure>
+          <figure class="gallery__slide"><button type="button" class="gallery__open"><img src="assets/galeria-04.webp" alt="Foto de Jeanna" loading="lazy" /></button></figure>
+          <figure class="gallery__slide"><button type="button" class="gallery__open"><img src="assets/galeria-05.webp" alt="Foto de Jeanna" loading="lazy" /></button></figure>
+          <figure class="gallery__slide"><button type="button" class="gallery__open"><img src="assets/galeria-06.webp" alt="Foto de Jeanna" loading="lazy" /></button></figure>
+        </div>
+        <div class="gallery__dots" id="galleryDots" aria-hidden="true"></div>
+        <p class="gallery__hint">
+          <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" /><circle cx="12" cy="13.5" r="3.6" /></svg>
+          Deslizá o tocá una foto
+        </p>
+      </section>
+
+      <section class="panel panel--music" aria-labelledby="music-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="music-title" class="sr-only">Música</h2>
+          <img class="piece" src="assets/musica.jpg" alt="Música. Acompañame a armar la playlist de ese día" width="941" height="1672" loading="lazy" />
+          <!-- Ecualizador: cada barra de la pieza sube y baja por su cuenta (la imagen queda quieta).
+               Las barras se arman desde script.js con assets/fx/eq. -->
+          <div class="fx-wrap fx-eq" id="eqBars" aria-hidden="true"></div>
+          <a
+            class="hotspot hotspot--music"
+            href="https://open.spotify.com/playlist/3bpoEQgdqsW1YLVLPCU4eQ"
+            target="_blank"
+            rel="noreferrer"
+          >
+            <span class="sr-only">Escuchar la playlist en Spotify</span>
+          </a>
+        </div>
+      </section>
+
+      <!-- Regalos: solo la pieza con el ícono del sobre (sin datos de transferencia). -->
+      <section class="panel panel--gifts" aria-labelledby="gifts-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="gifts-title" class="sr-only">Regalos</h2>
+          <img
+            class="piece"
+            src="assets/regalos.jpg"
+            alt="Regalos. Tu presencia es mi mejor regalo"
+            width="941"
+            height="1672"
+            loading="lazy"
+          />
+          <!-- La caja "respira", la cruza un reflejo y del moño salen chispas. -->
+          <div class="fx-wrap" aria-hidden="true">
+            <div class="fx fx-gift">
+              <img src="assets/fx/regalo.png" alt="" loading="lazy" />
+              <span class="fx-gift__shine"></span>
+            </div>
+            <div class="fx fx-bow-sparks"><i style="--a: -150deg"></i><i style="--a: -110deg"></i><i style="--a: -70deg"></i><i style="--a: -30deg"></i><i style="--a: -200deg"></i><i style="--a: 20deg"></i></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="panel panel--confirmation" aria-labelledby="confirmation-title" style="--edge-top: #f6dcdb; --edge-bottom: #f3d2d1">
+        <div class="panel__stage">
+          <h2 id="confirmation-title" class="sr-only">Confirmación de asistencia</h2>
+          <img
+            class="piece"
+            src="assets/confirmacion.jpg"
+            alt="Confirmación de asistencia. Confirma antes del 15 de diciembre"
+            width="941"
+            height="1672"
+            loading="lazy"
+          />
+          <!-- La burbuja del mensaje "llega" con un saltito y la pantalla brilla. -->
+          <div class="fx-wrap" aria-hidden="true">
+            <span class="fx fx-glare fx-glare--phone"></span>
+            <img class="fx fx-bubble" src="assets/fx/burbuja.png" alt="" loading="lazy" />
+          </div>
+          <a
+            id="boton-confirmar"
+            class="hotspot hotspot--confirmation"
+            aria-label="Confirmar asistencia"
+            aria-disabled="true"
+          >
+            <span class="sr-only">Confirmar asistencia</span>
+          </a>
+        </div>
+      </section>
+
+      <footer class="panel panel--footer" aria-label="BloomDate y redes sociales">
+        <img
+          src="assets/footer-jeanna.jpg"
+          alt="Hecho con amor por BloomDate. WhatsApp, Instagram y sitio web"
+          width="2172"
+          height="724"
+          loading="lazy"
+        />
+        <a
+          class="footer-link footer-link--whatsapp"
+          href="https://wa.me/541140436324"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Contactar a BloomDate por WhatsApp"
+        ></a>
+        <a
+          class="footer-link footer-link--instagram"
+          href="https://www.instagram.com/bloomdate.invitaciones/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Ver BloomDate Invitaciones en Instagram"
+        ></a>
+        <a
+          class="footer-link footer-link--website"
+          href="https://bloomdate-site.netlify.app/"
+          target="_blank"
+          rel="noreferrer"
+          aria-label="Visitar el sitio web de BloomDate"
+        ></a>
+      </footer>
+    </main>
+
+    <!-- Cámara que baja por la invitación con el scroll y en cada pantalla saca una foto:
+         flash, zoom del lente, polaroid que sale impresa, ráfaga... -->
+    <div class="cam-ride" id="camRide" aria-hidden="true">
+      <div class="cam-ride__mover" id="camMover">
+        <span class="cam-ride__shadow" id="camShadow"></span>
+        <div class="cam-ride__pose" id="camPose">
+          <div class="cam-ride__print" id="camPrint"><span></span></div>
+          <svg class="cam-ride__body" viewBox="0 0 200 140">
+            <defs>
+              <linearGradient id="camShell" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#f8d3c7" />
+                <stop offset="0.5" stop-color="#d88f78" />
+                <stop offset="1" stop-color="#a8604d" />
+              </linearGradient>
+              <linearGradient id="camLeather" x1="0" y1="0" x2="0" y2="1">
+                <stop offset="0" stop-color="#fbe4e1" />
+                <stop offset="1" stop-color="#f1c3be" />
+              </linearGradient>
+              <radialGradient id="camGlass" cx="0.38" cy="0.35" r="0.75">
+                <stop offset="0" stop-color="#bfeeea" />
+                <stop offset="0.35" stop-color="#4fb3ad" />
+                <stop offset="0.75" stop-color="#1d4d52" />
+                <stop offset="1" stop-color="#0f2629" />
+              </radialGradient>
+            </defs>
+            <!-- Botón disparador y visor -->
+            <rect x="138" y="10" width="26" height="12" rx="4" fill="url(#camShell)" stroke="#9c5a48" stroke-width="1.4" />
+            <path d="M62 30 l10 -16 h56 l10 16z" fill="url(#camShell)" stroke="#9c5a48" stroke-width="1.4" />
+            <!-- Cuerpo -->
+            <rect x="8" y="28" width="184" height="104" rx="16" fill="url(#camShell)" stroke="#9c5a48" stroke-width="1.6" />
+            <rect x="14" y="44" width="172" height="72" rx="6" fill="url(#camLeather)" />
+            <path d="M14 52h172M14 108h172" stroke="#e7b0a8" stroke-width="1" opacity="0.8" />
+            <!-- Flash -->
+            <rect x="20" y="34" width="30" height="16" rx="3" fill="#fff8f6" stroke="#9c5a48" stroke-width="1.2" />
+            <path d="M24 38h22M24 42h22M24 46h22" stroke="#f0c9c0" stroke-width="1" />
+            <circle cx="168" cy="40" r="4" fill="#5fc4bd" stroke="#9c5a48" stroke-width="1" />
+            <!-- Lente: el anillo gira y el vidrio crece con el zoom -->
+            <g class="cam-ride__lens" id="camLens">
+              <circle cx="100" cy="80" r="44" fill="url(#camShell)" stroke="#9c5a48" stroke-width="1.6" />
+              <circle cx="100" cy="80" r="37" fill="#3a2a2a" />
+              <g class="cam-ride__ring" id="camRing">
+                <circle cx="100" cy="80" r="37" fill="none" stroke="#f6cbbb" stroke-width="2" stroke-dasharray="3 5" />
+              </g>
+              <circle cx="100" cy="80" r="28" fill="url(#camGlass)" />
+              <circle cx="100" cy="80" r="16" fill="none" stroke="#9fe3dd" stroke-width="1" opacity="0.5" />
+              <ellipse cx="90" cy="69" rx="8" ry="5" fill="#fff" opacity="0.75" transform="rotate(-30 90 69)" />
+              <circle cx="111" cy="92" r="2.5" fill="#fff" opacity="0.5" />
+            </g>
+            <text x="100" y="128" text-anchor="middle" font-family="'Great Vibes', cursive" font-size="15" fill="#fff6f3">Jeanna</text>
+          </svg>
+          <span class="cam-ride__flash" id="camFlash"></span>
+        </div>
+      </div>
+    </div>
+
+    <!-- Fecha "por revelar": cuarto oscuro. Se pasa el dedo para revelar la foto. -->
+    <div class="date-gate" id="dateGate" hidden>
+      <img class="piece" src="assets/fecha-hora.jpg" alt="Día y hora. 30 de diciembre de 2026, 8:00 p. m." width="941" height="1672" />
+      <canvas class="date-gate__canvas" id="revealCanvas" aria-label="Pasá el dedo para revelar la fecha"></canvas>
+      <div class="magic-trail" id="magicTrail" aria-hidden="true"></div>
+      <div class="reveal-guide" aria-hidden="true">
+        <svg class="reveal-guide__icon" viewBox="0 0 24 24"><path d="M4 8h3l2-3h6l2 3h3a1 1 0 0 1 1 1v10a1 1 0 0 1-1 1H4a1 1 0 0 1-1-1V9a1 1 0 0 1 1-1z" /><circle cx="12" cy="13.5" r="3.6" /></svg>
+        <strong>HAY UNA FECHA POR REVELAR</strong>
+        <span>Pasá tu dedo sobre la pantalla</span>
+        <div class="finger-demo"><b>☝</b><i></i></div>
+      </div>
+      <button id="revealSkip" class="reveal-skip" type="button">REVELAR FECHA</button>
+    </div>
+
+    <dialog id="photoViewer" class="photo-viewer" aria-label="Foto ampliada">
+      <img id="photoViewerImg" class="photo-viewer__img" src="" alt="" />
+      <button class="photo-viewer__btn photo-viewer__close" type="button" data-viewer="close" aria-label="Cerrar">✕</button>
+      <button class="photo-viewer__btn photo-viewer__prev" type="button" data-viewer="prev" aria-label="Foto anterior">‹</button>
+      <button class="photo-viewer__btn photo-viewer__next" type="button" data-viewer="next" aria-label="Foto siguiente">›</button>
+      <p class="photo-viewer__count" id="photoViewerCount" aria-live="polite"></p>
+    </dialog>
+
+    <button
+      id="audioToggle"
+      class="audio-toggle"
+      type="button"
+      aria-label="Reproducir música"
+      aria-pressed="false"
+      hidden
+    >
+      <span class="audio-toggle__note" aria-hidden="true">♫</span>
+      <span class="audio-toggle__state" aria-hidden="true"></span>
+    </button>
+    <audio id="invitationAudio" src="assets/musica.m4a?v=1" loop preload="metadata"></audio>
+
+    <script src="script.js?v=20261127-7"></script>
+    <script src="assets/invitation-personalization.js?v=20261128-1"></script>
+  </body>
+</html>
