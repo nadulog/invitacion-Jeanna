@@ -153,7 +153,8 @@ a {
   width: 76%;
   height: 31%;
   place-items: center;
-  padding: 0 0.2em;
+  padding: 2.5cqw 3cqw;
+  overflow: hidden;
   background: linear-gradient(180deg, #fbe0d8 6%, #eeb2a3 28%, #c27063 50%, #a9544c 60%, #dc9484 78%, #f8d2c6 96%);
   -webkit-background-clip: text;
   background-clip: text;

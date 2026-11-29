@@ -15,6 +15,32 @@ document.querySelectorAll(".panel img.piece").forEach((img) => {
   img.addEventListener("error", hidePanel, { once: true });
 });
 
+/* Nombres de invitados: la letra se achica sola hasta que todos los nombres entran
+   en el recuadro de la película (con nombres cortos queda grande). */
+const guestName = document.querySelector("#nombres-invitados");
+
+function fitGuestName() {
+  if (!guestName || !guestName.textContent.trim()) return;
+  const stageWidth = guestName.parentElement.clientWidth;
+  if (!stageWidth) return;
+  const min = stageWidth * 0.045;
+  let size = stageWidth * 0.13;
+  guestName.style.fontSize = `${size}px`;
+  while (
+    size > min &&
+    (guestName.scrollHeight > guestName.clientHeight + 1 || guestName.scrollWidth > guestName.clientWidth + 1)
+  ) {
+    size *= 0.94;
+    guestName.style.fontSize = `${size}px`;
+  }
+}
+
+if (guestName) {
+  new MutationObserver(fitGuestName).observe(guestName, { childList: true, characterData: true, subtree: true });
+  window.addEventListener("resize", fitGuestName);
+  document.fonts?.ready.then(fitGuestName);
+}
+
 /* Cuenta regresiva. */
 const countdownFields = {
   days: document.querySelector("#days"),
